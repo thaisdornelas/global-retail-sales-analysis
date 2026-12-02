@@ -1,0 +1,11 @@
+customer_id,customer_name,region,signup_date,email
+1001,Ana Costa,Southeast,2024-01-12,ana@example.com
+1002,Bruno Lima,South,2024-02-03,bruno@example.com
+1003,Carla Souza,Northeast,2024-02-18,
+1004,Diego Alves,Southeast,2024-03-05,diego@example.com
+1005,Elisa Martins,North,2024-03-22,elisa@example.com
+1006,Fabio Rocha,South,2024-04-10,fabio@example.com
+1007,Gabi Nunes,Northeast,2024-04-26,gabi@example.com
+1008,Hugo Reis,Southeast,2024-05-14,
+1009,Iara Melo,Central-West,2024-05-29,iara@example.com
+1010,João Prado,North,2024-06-11,joao@example.com
